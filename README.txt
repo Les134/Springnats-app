@@ -1,0 +1,1 @@
+Run with: npm install then npm start OR upload to Vercel
